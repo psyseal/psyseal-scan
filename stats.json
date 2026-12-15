@@ -1,16 +1,12 @@
 {
-  "updated_at": "2026-12-14T03:50:51Z",
+  "updated_at": "2026-12-15T10:08:44Z",
   "npm": {
     "package": "psyseal-scan",
     "last_day": 10,
-    "last_week": 139,
-    "last_week_range": "2026-12-06 to 2026-12-12",
-    "last_month": 411,
+    "last_week": 136,
+    "last_week_range": "2026-12-07 to 2026-12-13",
+    "last_month": 407,
     "daily": [
-      {
-        "day": "2026-11-13",
-        "downloads": 14
-      },
       {
         "day": "2026-11-14",
         "downloads": 4
@@ -125,6 +121,10 @@
       },
       {
         "day": "2026-12-12",
+        "downloads": 10
+      },
+      {
+        "day": "2026-12-13",
         "downloads": 10
       }
     ]
